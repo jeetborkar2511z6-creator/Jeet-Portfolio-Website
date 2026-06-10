@@ -80,6 +80,16 @@ export default function Contact() {
                 </a>
               ))}
             </div>
+
+            {/* QR Code Section */}
+            <div className="mt-12 flex flex-col items-center justify-center border-t border-neon-blue/20 pt-8">
+              <p className="text-neon-cyan/70 text-sm mb-4 uppercase tracking-widest font-mono">Scan to access Live Terminal</p>
+              <img 
+                src="/qrcode.png.png" 
+                alt="Website QR Code" 
+                className="w-32 h-32 border-2 border-neon-blue p-1 rounded-md shadow-[0_0_15px_rgba(0,243,255,0.3)] bg-white" 
+              />
+            </div>
           </div>
         </motion.div>
       </div>
