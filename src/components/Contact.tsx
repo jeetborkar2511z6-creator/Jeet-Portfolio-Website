@@ -83,7 +83,6 @@ export default function Contact() {
 
             {/* QR Code Section */}
             <div className="mt-12 flex flex-col items-center justify-center border-t border-neon-blue/20 pt-8">
-              <p className="text-neon-cyan/70 text-sm mb-4 uppercase tracking-widest font-mono">Scan to access Live Terminal</p>
               <img 
                 src="/qrcode.png.png" 
                 alt="Website QR Code" 
